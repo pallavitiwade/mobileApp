@@ -1,0 +1,227 @@
+*{
+	padding:0;
+	margin:0;
+	box-sizing:border-box;
+	line-height:1.5;
+}
+.heroSection{
+	background:linear-gradient(rgb(218,51,45,0.5)),url('../images/Background.jpg');
+	background-repeat:no-repeat;
+	background-position:center;
+	background-size:100% 100%;
+	/*background-size:cover*/
+	padding:45px 0 65px 0;
+	overflow:hidden;
+	background-attachment:fixed;
+
+}
+
+.heroSection header{
+	margin-bottom:140px;
+}
+
+.heroSection .navbar li{
+	display:inline-block;
+	margin-left:10px;
+	
+}
+.heroSection .navbar li a{
+	color:#fff;
+	font-size:16px;
+	font-weight:400;
+	text-decoration:uppercase;
+	padding:10px;
+	position:relative;
+	
+	
+}
+
+.heroSection .navbar li a::after{
+	content:'';
+	height:3px;
+	width:0;
+	background-color:#fff;
+	position:absolute;
+	bottom:0;
+	left:0;
+	transition:all 0.7s linear;
+}
+.heroSection .navbar li a:hover::after{
+	width:100%;
+}
+.herosection .hero-info h2{
+	margin-bottom:60px;
+}
+
+.heroSection .hero-info h3{
+	font-size:36px;
+	color:#fff;
+	font-weight:400;
+	margin-bottom:50px;
+}
+.heroSection .hero-info a{
+	background-color:#282828;
+	color:#fff;
+	padding:15px 50px 15px 35px;
+	border-radius:45px;
+	font-size:18px;
+	font-weight:bold;
+	text-transform:uppercase;
+}
+.heroSection .hero-info a i{
+	margin-right:20px;
+	font-size:45px;
+	vertical-align:middle;
+}
+.heroSection .mob-img{
+	position:relative;
+}
+.heroSection .mob-img img{
+	position:absolute;
+	right:10px;
+	top:-40px;
+	border-radius:35px;
+}
+/*................................heroSectionend......................*/
+.app-features{
+	padding:85px 0 110px;
+}
+.app-features .features-heading h2{
+	color:#8a8a8a;
+	font-weight:bold;
+	text-transform:uppercase;
+	font-size:52px;
+	margin-bottom:45px;
+}
+.app-features .features-heading p{
+	font-size:22px;
+	font-weight:400;
+	color:#3a3a3a;
+	text-transform:capitalize;
+	margin-bottom:65px;
+	
+}
+
+.app-features .features-info figure{
+	margin:0 auto 35px;
+	width:180px;
+	height:180px;
+}
+.app-features .features-info h2{
+	font-size:24px;
+	font-weight:bold;
+	color:#lalala;
+	text-transform:uppercase;
+	margin-bottom:45px;
+}
+
+.app-features .features-info p{
+	font-size:18px;
+	font-weight:400px;
+	color:#646464;
+	text-transform:capitalize;
+
+}
+/*......................app-features end..................*/
+.fruitSection{
+	padding:195px 0 170px;
+	Background:url('../images/face.jpg');
+	background-repeat:no-repeat;
+	background-size:cover;
+	background-position:right;
+	background-attachment:fixed;
+}
+.fruitSection .fruits-info h2{
+	margin-bottom:50px;
+	
+}
+.fruitSection .fruits-info p{
+	font-size:24px;
+	font-weight:400;
+	color:#585858;
+	margin-bottom:75px;
+	text-transform:capitalize;
+	
+}
+.fruitSection .fruits-info a{
+	background-color:#d9332d;
+	color:#fff;
+	text-transform:uppercase;
+	padding:20px 25px;
+	border-radius:45px;
+}
+/*...............fruitSection end..................*/
+
+.footerSection{
+	padding:120px 0 150px;
+    background-color:#2e2e38;
+
+}
+.footerSection .footer-logo{
+	margin-bottom:60px;
+}
+.footerSection .footer-list .box{
+	width:50px;
+	height:50px;
+	background-color:#e74c3c
+}
+.footer-list li{
+	margin-bottom:25px;
+}
+.footer-list li .cake-info{
+	display:inline-block;
+}
+.footer-list li .box-info{
+	margin-left:15px;
+	margin-top:5px;
+}
+.footer-list li .cake-info p{
+	color:#fff;
+	font-weight:400px;
+	text-transform:capitalize;
+	font-size:15px;
+}
+
+.footerSection .tweet-part li{
+	font-size:15px;
+	color:#fff;
+	font-weight:400;
+	margin-bottom:25px;
+	
+}
+.footerSection .tweet-part li p:first-child{
+	margin:10px 0 10px;
+}
+
+.footerSection .about-info p{
+	color:#fff;
+	font-weight:400;
+	font-style:italic;
+	font-size:15px;
+}
+/*............footerSection end..................*/
+
+footer{
+	padding:40px;
+	background-color:#d7dedc;
+}
+ .footer-info-section p, .footer-info-section a{
+	display:inline-block;
+	padding-left:35px;
+
+}
+
+.footer-info-section p{
+		padding-top:10px;
+		font-size:20px;
+		font-weight:400;
+		color:#000;
+}
+footer .footer-info-section p span{
+	margin:0 20px;
+}
+footer .footer-info-section a{
+	font-size:35px; 
+	border-radius:5px;
+	margin-left:40px;
+}
